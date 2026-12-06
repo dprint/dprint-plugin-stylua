@@ -58,7 +58,7 @@ Option values are camelCase versions of StyLua's (ex. `"AutoPreferSingle"` is `"
 
 The plugin doesn't read `stylua.toml`, `.stylua.toml` or `.editorconfig` files, so move that configuration into dprint.json. `-- stylua: ignore` comments work as they do with StyLua, and range formatting is supported.
 
-For an overview of the config, see https://github.com/dprint/dprint-plugin-stylua/blob/main/deployment/schema.json
+For an overview of the config, see https://dprint.dev/plugins/stylua/config/
 
 ## JS Formatting API
 
