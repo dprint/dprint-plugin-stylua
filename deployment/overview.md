@@ -2,7 +2,7 @@ Wrapper plugin that formats Lua and Luau code via [StyLua](https://github.com/Jo
 
 Formats .lua and .luau files. Lua 5.1 through 5.4, Luau, LuaJIT, and CfxLua are supported.
 
-## Install and Setup
+## Install and setup
 
 In your project's directory with a dprint.json file, run:
 
